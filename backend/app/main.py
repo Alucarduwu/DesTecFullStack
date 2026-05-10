@@ -8,6 +8,8 @@ from app.routes.flights import router as flights_router
 from app.database import initialize_database
 from app.seed import seed_database
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Reto Técnico FullStack - Casa Mecate",
     description="API REST para consumir datos de StackOverflow y vuelos en México.",
